@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aarth gupta | AI/ML Portfolio</title>
+  <meta name="description" content="Portfolio of Aarth gupta, CSE student at JECRC University specializing in AI and ML.">
+
+  <!-- Apply saved theme before first paint (prevents dark-to-light flash) -->
+  <script>
+    try {
+      var t = localStorage.getItem("aarth-portfolio-cyber-theme");
+      document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
+    } catch (e) {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="matrix-glow-layer" aria-hidden="true"></div>
+
+  <header class="global-header">
+    <div class="container header-container">
+      <a href="#top" class="brand-signature">aarth<span>.dev</span></a>
+
+      <nav id="navigation-matrix" class="navigation-links" aria-label="Primary">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="theme-switch" class="theme-switch-btn" type="button" aria-label="Toggle color theme">
+          <span class="mode-label">Mode: Dark</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navigation-matrix">
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero-block">
+      <div class="container hero-layout">
+        <div>
+          <div class="badge-row">
+            <span class="status-indicator animate-pulse"></span>
+            <span class="badge-text">CSE Student · JECRC University</span>
+          </div>
+          <h1 class="hero-headline">Aarth gupta</h1>
+          <p class="hero-summary">Computer science student specializing in AI and ML. I build deep learning and LLM projects, and I'm teaching myself backend development alongside my coursework.</p>
+          <div class="hero-actions-row">
+            <a href="#projects" class="action-trigger filled">View Projects</a>
+            <a href="#contact" class="action-trigger outlined">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-focus-aside">
+          <div class="focus-card">
+            <span class="focus-tag">Current focus</span>
+            <h2 class="focus-title">Deep Learning &amp; LLM Engineering</h2>
+            <p class="focus-description">Building on a classical ML foundation, with backend web development as a second track.</p>
+            <div class="focus-tech-tags">
+              <span>Deep Learning</span>
+              <span>LLMs</span>
+              <span>Machine Learning</span>
+              <span>Backend</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-block separator-top surface-tint">
+      <div class="container grid-split">
+        <div>
+          <span class="section-index">01 / ABOUT</span>
+          <h2 class="block-headline">Background</h2>
+        </div>
+        <div class="about-cards-row">
+          <div class="info-card">
+            <span class="info-num">EDU</span>
+            <h4>Education</h4>
+            <p>B.Tech in Computer Science Engineering at JECRC University, specializing in Artificial Intelligence and Machine Learning.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-num">FOCUS</span>
+            <h4>AI &amp; ML</h4>
+            <p>Classical machine learning foundation, now concentrating on deep learning and LLM engineering.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-num">BUILD</span>
+            <h4>Backend &amp; Web</h4>
+            <p>Self-taught backend development, with web projects built in vanilla JavaScript. Progress is shared publicly on LinkedIn.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-block separator-top">
+      <div class="container">
+        <div class="projects-header-block">
+          <div>
+            <span class="section-index">02 / PROJECTS</span>
+            <h2 class="block-headline-isolated">Selected work</h2>
+          </div>
+          <p class="paragraph-lead-restricted">Five repositories covering Python fundamentals and vanilla JavaScript web apps. Filter by type or search by keyword.</p>
+        </div>
+
+        <div class="filter-panel-box">
+          <div class="search-input-wrapper">
+            <span class="search-icon" aria-hidden="true">&#9906;</span>
+            <input id="project-search-node" type="search" placeholder="Search projects..." aria-label="Search projects" autocomplete="off">
+          </div>
+          <div class="filter-tag-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-tag active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tag" data-filter="python" aria-pressed="false">Python</button>
+            <button type="button" class="filter-tag" data-filter="web" aria-pressed="false">Web</button>
+          </div>
+        </div>
+
+        <div id="repositories-grid-root" class="projects-grid-system">
+
+          <!-- PROJECT 01 -->
+          <article class="project-registry-card interactive-hover animate-card" data-category="python">
+            <div class="card-header-meta">
+              <span class="card-registry-id">PROJECT 01</span>
+              <span class="card-registry-type">Python / Logic</span>
+            </div>
+            <div class="card-main-body">
+              <h3 class="card-project-title">Fibonacci &amp; Factorial</h3>
+              <p class="card-project-text">Python exercises on sequence generation and algorithmic logic: iterative Fibonacci series and factorials of positive integers using loop multiplication.</p>
+            </div>
+            <div class="card-footer-controls">
+              <div class="card-tech-pills">
+                <span>Python</span>
+                <span>Algorithms</span>
+                <span>Control Flow</span>
+              </div>
+              <a href="https://github.com/aarth1231/python-basics-25bcon0632-fibonacci-factorial" target="_blank" rel="noopener" class="card-github-link">View on GitHub &nearr;</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-registry-card interactive-hover animate-card" data-category="python">
+            <div class="card-header-meta">
+              <span class="card-registry-id">PROJECT 02</span>
+              <span class="card-registry-type">Python / Data Structures</span>
+            </div>
+            <div class="card-main-body">
+              <h3 class="card-project-title">Python Basic Struct</h3>
+              <p class="card-project-text">Basic structure-related concepts in Python, working with key-value dictionaries and formatted string output (f-strings).</p>
+            </div>
+            <div class="card-footer-controls">
+              <div class="card-tech-pills">
+                <span>Python</span>
+                <span>Data Structures</span>
+              </div>
+              <a href="https://github.com/aarth1231/python-basics-25BCON0632-struct-to-dict-main" target="_blank" rel="noopener" class="card-github-link">View on GitHub &nearr;</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 -->
+          <article class="project-registry-card interactive-hover animate-card" data-category="python">
+            <div class="card-header-meta">
+              <span class="card-registry-id">PROJECT 03</span>
+              <span class="card-registry-type">Python / Debugging</span>
+            </div>
+            <div class="card-main-body">
+              <h3 class="card-project-title">Correcting Grade</h3>
+              <p class="card-project-text">Corrects and processes student grades: calculates class averages, identifies top performers, and includes unit tests for the grading logic.</p>
+            </div>
+            <div class="card-footer-controls">
+              <div class="card-tech-pills">
+                <span>Python</span>
+                <span>Problem Solving</span>
+                <span>Unit Testing</span>
+              </div>
+              <a href="https://github.com/aarth1231/correcting-grade-25bcon0632" target="_blank" rel="noopener" class="card-github-link">View on GitHub &nearr;</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 04 -->
+          <article class="project-registry-card interactive-hover animate-card" data-category="web">
+            <div class="card-header-meta">
+              <span class="card-registry-id">PROJECT 04</span>
+              <span class="card-registry-type">Web Application</span>
+            </div>
+            <div class="card-main-body">
+              <h3 class="card-project-title">Quiz Application</h3>
+              <p class="card-project-text">Interactive quiz built with vanilla web technologies: dynamic question rendering, event-driven option selection, and real-time score tracking.</p>
+            </div>
+            <div class="card-footer-controls">
+              <div class="card-tech-pills">
+                <span>JavaScript</span>
+                <span>DOM Manipulation</span>
+              </div>
+              <a href="https://github.com/aarth1231/quiz-PE-main" target="_blank" rel="noopener" class="card-github-link">View on GitHub &nearr;</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 05 -->
+          <article class="project-registry-card interactive-hover animate-card" data-category="web">
+            <div class="card-header-meta">
+              <span class="card-registry-id">PROJECT 05</span>
+              <span class="card-registry-type">Web Application</span>
+            </div>
+            <div class="card-main-body">
+              <h3 class="card-project-title">Reading List</h3>
+              <p class="card-project-text">Responsive reading-list app: organize books by reading status, add custom books, track totals, and filter shelves.</p>
+            </div>
+            <div class="card-footer-controls">
+              <div class="card-tech-pills">
+                <span>HTML5</span>
+                <span>CSS Layouts</span>
+              </div>
+              <a href="https://github.com/aarth1231/reading_list-main" target="_blank" rel="noopener" class="card-github-link">View on GitHub &nearr;</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p id="no-results" class="empty-state" hidden>No projects match this search. Clear the search box or choose another category.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-block separator-top surface-tint">
+      <div class="container contact-split-grid">
+        <div class="contact-left-branding">
+          <span class="contact-eyebrow-index">03 / CONTACT</span>
+          <h2 class="contact-main-headline">Let's build<br>something<br>useful.</h2>
+          <p class="contact-subtext-copy">Interested in connecting, discussing coursework, or exploring project collaborations? Reach out through any of these three channels.</p>
+        </div>
+
+        <div class="contact-directory-stack">
+          <div class="directory-panel-row">
+            <div class="directory-meta-group">
+              <span class="directory-upper-label">GITHUB</span>
+              <p class="directory-address-value">github.com/aarth1231</p>
+            </div>
+            <a href="https://github.com/aarth1231" target="_blank" rel="noopener" class="directory-action-trigger standard-btn">
+              <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              Visit GitHub &nearr;
+            </a>
+          </div>
+
+          <div class="directory-panel-row">
+            <div class="directory-meta-group">
+              <span class="directory-upper-label">EMAIL</span>
+              <p class="directory-address-value">aarthgupta@gmail.com</p>
+            </div>
+            <a href="mailto:aarthgupta@gmail.com" class="directory-action-trigger highlighted-btn">
+              Send Email
+              <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+          </div>
+
+          <div class="directory-panel-row">
+            <div class="directory-meta-group">
+              <span class="directory-upper-label">LINKEDIN</span>
+              <p class="directory-address-value">Aarth gupta</p>
+            </div>
+            <a href="https://www.linkedin.com/in/aarthgupta/" target="_blank" rel="noopener" class="directory-action-trigger standard-btn">
+              <svg class="icon-svg" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              Connect on LinkedIn &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="global-system-footer">
+    <div class="container footer-flex-container">
+      <p class="footer-build-stamp">&copy; 2026 Aarth gupta</p>
+      <a href="#top" class="root-navigation-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
