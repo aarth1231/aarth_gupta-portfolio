@@ -1,4 +1,4 @@
-# Anshdeep Manocha Portfolio
+# Aarth Gupta Portfolio
 
 ## Run in VS Code
 1. Extract the ZIP file.
